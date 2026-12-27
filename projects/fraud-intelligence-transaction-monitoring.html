@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>Fraud Intelligence | Transaction Monitoring — Elvys Pascoal</title>
+<style>
+:root{--bg:#080d18;--panel:#101b2b;--line:#263646;--text:#edf5ff;--muted:#a8b7ca;--cyan:#5de1ec;--blue:#917aff;--gold:#e7bd54}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% 0%,rgba(23,100,145,.18),transparent 38%),var(--bg);color:var(--text);font:15px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:16px}
+.brand{font-weight:850;letter-spacing:.1em;font-size:13px}.brand span{color:var(--cyan)}
+.nav{display:flex;gap:18px;align-items:center}.nav a{color:var(--muted);font-size:13px}.lang{border:1px solid var(--line);border-radius:9px;padding:8px 13px;background:var(--panel);color:var(--text);cursor:pointer}
+main{padding:42px 0 70px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:.18em;font-weight:850;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-.045em;max-width:850px;margin:14px 0}h1 em{font-style:normal;background:linear-gradient(100deg,var(--cyan),var(--blue));color:transparent;background-clip:text}
+.lead{max-width:850px;color:var(--muted);font-size:16px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.tag{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 10px;font-size:11px;color:#dce8f5}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 32px}.btn{display:inline-block;padding:11px 15px;border-radius:9px;border:1px solid var(--line);background:var(--panel);font-weight:750;font-size:12px}.btn.primary{background:linear-gradient(110deg,var(--cyan),var(--blue));color:#07121e;border:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.stat{background:linear-gradient(145deg,#111f32,#0d1524);border:1px solid var(--line);border-radius:14px;padding:18px}.stat strong{display:block;color:var(--cyan);font-size:27px;line-height:1.2}.stat span{display:block;color:var(--muted);font-size:11px;margin-top:8px}
+section{padding:30px 0;border-top:1px solid var(--line)}h2{font-size:23px;margin:0 0 12px}h3{font-size:15px;margin:0 0 7px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.box{border:1px solid var(--line);background:var(--panel);border-radius:13px;padding:18px}.box p{color:var(--muted);font-size:13px;margin:0}.callout{border:1px solid #806b43;background:#241f16;border-radius:12px;padding:16px;color:#f4e8ce;font-size:13px;margin-top:16px}
+ul,ol{color:var(--muted);padding-left:21px}li{margin:7px 0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:11px;border-bottom:1px solid var(--line)}th{color:var(--cyan)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.nav a{display:none}main{padding-top:30px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="../index.html">ELVYS <span>PASCOAL</span></a>
+  <nav class="nav"><a href="../index.html#projects" data-pt="← Voltar ao portfólio" data-en="← Back to portfolio">← Voltar ao portfólio</a><button class="lang" id="lang" type="button">EN</button></nav>
+</header>
+<main class="wrap">
+  <div class="kicker">Case study · Fraud prevention · Transaction monitoring</div>
+  <h1>Fraud Intelligence <em>| Transaction Monitoring</em></h1>
+  <p class="lead" data-pt="Estudo analítico demonstrativo de monitoramento transacional que combina sinais comportamentais, regras explicáveis e score heurístico para priorizar transações suspeitas e avaliar o equilíbrio entre captura de eventos e volume de alertas." data-en="A demonstrative transaction-monitoring analytics study combining behavioral signals, explainable rules and a heuristic score to prioritize suspicious transactions and assess the trade-off between event capture and alert volume.">Estudo analítico demonstrativo de monitoramento transacional que combina sinais comportamentais, regras explicáveis e score heurístico para priorizar transações suspeitas e avaliar o equilíbrio entre captura de eventos e volume de alertas.</p>
+  <div class="tags"><span class="tag">Python</span><span class="tag">Pandas · NumPy</span><span class="tag">Matplotlib</span><span class="tag">Transaction Monitoring</span><span class="tag">Risk Scoring</span><span class="tag">Fraud Intelligence</span></div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/ElvysSergioPascoal425/fraud-intelligence-transaction-monitoring" target="_blank" rel="noopener">Ver repositório ↗</a>
+    <a class="btn" href="https://colab.research.google.com/github/ElvysSergioPascoal425/fraud-intelligence-transaction-monitoring/blob/main/fraud_intelligence_transaction_monitoring.ipynb" target="_blank" rel="noopener">Abrir notebook no Colab ↗</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong>30.000</strong><span data-pt="Transações sintéticas analisadas" data-en="Synthetic transactions analyzed">Transações sintéticas analisadas</span></div>
+    <div class="stat"><strong>538</strong><span data-pt="Casos de fraude simulados" data-en="Simulated fraud cases">Casos de fraude simulados</span></div>
+    <div class="stat"><strong>1,79%</strong><span data-pt="Taxa de fraude simulada" data-en="Simulated fraud rate">Taxa de fraude simulada</span></div>
+    <div class="stat"><strong>10,25%</strong><span data-pt="Transações sinalizadas no corte score ≥ 20" data-en="Transactions flagged at score threshold ≥ 20">Transações sinalizadas no corte score ≥ 20</span></div>
+  </div>
+  <section>
+    <h2 data-pt="O desafio de negócio" data-en="Business challenge">O desafio de negócio</h2>
+    <p class="muted" data-pt="Estruturar sinais de comportamento transacional em uma visão analítica que ajude a priorizar eventos suspeitos, tornar os critérios de sinalização explicáveis e comunicar o trade-off entre captura de fraude simulada e capacidade operacional de investigação." data-en="Structure transaction-behavior signals into an analytical view that helps prioritize suspicious events, makes alerting criteria explainable, and communicates the trade-off between simulated fraud capture and investigation capacity.">Estruturar sinais de comportamento transacional em uma visão analítica que ajude a priorizar eventos suspeitos, tornar os critérios de sinalização explicáveis e comunicar o trade-off entre captura de fraude simulada e capacidade operacional de investigação.</p>
+    <div class="grid">
+      <div class="box"><h3 data-pt="Priorização baseada em sinais" data-en="Signal-based prioritization">Priorização baseada em sinais</h3><p data-pt="Combinar valor, novo beneficiário, velocidade transacional, risco do dispositivo, distância geográfica e horário incomum." data-en="Combine transaction amount, new beneficiary, transaction velocity, device risk, geographic distance and unusual hour.">Combinar valor, novo beneficiário, velocidade transacional, risco do dispositivo, distância geográfica e horário incomum.</p></div>
+      <div class="box"><h3 data-pt="Visão de performance" data-en="Performance view">Visão de performance</h3><p data-pt="Medir precision, recall, F1 e taxa de alertas, além de comparar diferentes pontos de corte do score." data-en="Measure precision, recall, F1 and alert rate, and compare different score thresholds.">Medir precision, recall, F1 e taxa de alertas, além de comparar diferentes pontos de corte do score.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2 data-pt="Abordagem analítica" data-en="Analytical approach">Abordagem analítica</h2>
+    <ol>
+      <li data-pt="Geração de uma população sintética de 30 mil transações, com atributos de valor, horário, velocidade, dispositivo, beneficiário, canal e distância geográfica." data-en="Generate a synthetic population of 30,000 transactions with amount, hour, velocity, device, beneficiary, channel and geographic-distance attributes.">Geração de uma população sintética de 30 mil transações, com atributos de valor, horário, velocidade, dispositivo, beneficiário, canal e distância geográfica.</li>
+      <li data-pt="Validação inicial de qualidade: identificadores únicos, ausência de células nulas e valores de transação positivos." data-en="Initial data-quality validation: unique identifiers, no missing cells and positive transaction amounts.">Validação inicial de qualidade: identificadores únicos, ausência de células nulas e valores de transação positivos.</li>
+      <li data-pt="Construção de cinco regras explicáveis e score heurístico de 0 a 100, com faixas Low, Moderate, High e Critical." data-en="Build five explainable rules and a 0–100 heuristic score, with Low, Moderate, High and Critical bands.">Construção de cinco regras explicáveis e score heurístico de 0 a 100, com faixas Low, Moderate, High e Critical.</li>
+      <li data-pt="Avaliação de alertas e comparação de thresholds, com gráficos executivos e exemplo conceitual de SQL." data-en="Evaluate alerts and compare thresholds, supported by executive charts and a conceptual SQL example.">Avaliação de alertas e comparação de thresholds, com gráficos executivos e exemplo conceitual de SQL.</li>
+    </ol>
+    <div class="grid">
+      <div class="box"><h3>Rules & signals</h3><p>High amount + new beneficiary · velocity ≥ 5/hour · device risk ≥ 0.65 · geographic distance ≥ 250 km · unusual hour.</p></div>
+      <div class="box"><h3>Risk score</h3><p data-pt="Pesos ilustrativos e transparentes, combinados em um score heurístico. Não é modelo estatístico treinado nem parâmetro recomendado para produção." data-en="Illustrative, transparent weights combined into a heuristic score. It is not a trained statistical model or a production-recommended parameter.">Pesos ilustrativos e transparentes, combinados em um score heurístico. Não é modelo estatístico treinado nem parâmetro recomendado para produção.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2 data-pt="Resultados observados no cenário sintético" data-en="Observed results in the synthetic scenario">Resultados observados no cenário sintético</h2>
+    <p class="muted" data-pt="No threshold principal (score ≥ 20), o exercício sinalizou 10,25% das transações e capturou 52,42% dos casos de fraude simulados. A precisão foi 9,17%, evidenciando o volume de falsos positivos que precisaria ser considerado em uma operação real." data-en="At the main threshold (score ≥ 20), the exercise flagged 10.25% of transactions and captured 52.42% of simulated fraud cases. Precision was 9.17%, illustrating the false-positive volume that would need to be considered in a real operation.">No threshold principal (score ≥ 20), o exercício sinalizou 10,25% das transações e capturou 52,42% dos casos de fraude simulados. A precisão foi 9,17%, evidenciando o volume de falsos positivos que precisaria ser considerado em uma operação real.</p>
+    <div class="table-wrap"><table><thead><tr><th>Métrica</th><th>Resultado</th><th>Leitura</th></tr></thead><tbody>
+      <tr><td>Precision</td><td>9,17%</td><td data-pt="Parcela dos alertas que correspondeu a fraude simulada." data-en="Share of alerts that matched simulated fraud.">Parcela dos alertas que correspondeu a fraude simulada.</td></tr>
+      <tr><td>Recall / fraud capture</td><td>52,42%</td><td data-pt="Parcela dos casos simulados capturada pelos alertas." data-en="Share of simulated cases captured by alerts.">Parcela dos casos simulados capturada pelos alertas.</td></tr>
+      <tr><td>F1-score</td><td>0,156</td><td data-pt="Síntese do equilíbrio entre precision e recall." data-en="Summary of the balance between precision and recall.">Síntese do equilíbrio entre precision e recall.</td></tr>
+      <tr><td>Alert rate</td><td>10,25%</td><td data-pt="Parcela das transações encaminhadas à fila de revisão." data-en="Share of transactions routed to the review queue.">Parcela das transações encaminhadas à fila de revisão.</td></tr>
+    </tbody></table></div>
+    <div class="callout" data-pt="Interpretação: os números são resultados internos de uma simulação reproduzível, não estimativas de mercado nem evidência de eficácia em dados bancários reais. O baixo precision destaca a necessidade de calibrar regras, limites e capacidade operacional antes de qualquer uso real." data-en="Interpretation: these figures are outputs of a reproducible simulation, not market estimates or evidence of effectiveness on real banking data. The low precision highlights the need to calibrate rules, thresholds and operational capacity before any real-world use.">Interpretação: os números são resultados internos de uma simulação reproduzível, não estimativas de mercado nem evidência de eficácia em dados bancários reais. O baixo precision destaca a necessidade de calibrar regras, limites e capacidade operacional antes de qualquer uso real.</div>
+  </section>
+  <section>
+    <h2 data-pt="Governança e próximos passos" data-en="Governance and next steps">Governança e próximos passos</h2>
+    <ul>
+      <li data-pt="Definir taxonomia de fraude e critérios de rotulagem com as áreas responsáveis." data-en="Define fraud taxonomy and labeling criteria with accountable teams.">Definir taxonomia de fraude e critérios de rotulagem com as áreas responsáveis.</li>
+      <li data-pt="Validar representatividade, viés, estabilidade e qualidade dos dados." data-en="Validate data representativeness, bias, stability and quality.">Validar representatividade, viés, estabilidade e qualidade dos dados.</li>
+      <li data-pt="Calibrar regras por produto, canal, perfil e jornada, com validação independente." data-en="Calibrate rules by product, channel, customer segment and journey, with independent validation.">Calibrar regras por produto, canal, perfil e jornada, com validação independente.</li>
+      <li data-pt="Monitorar falsos positivos, falsos negativos, perdas, tempo de análise e drift." data-en="Monitor false positives, false negatives, losses, investigation time and drift.">Monitorar falsos positivos, falsos negativos, perdas, tempo de análise e drift.</li>
+      <li data-pt="Manter trilha de auditoria, controle de mudanças e aprovação formal antes de qualquer implantação." data-en="Maintain audit trails, change control and formal approval before any deployment.">Manter trilha de auditoria, controle de mudanças e aprovação formal antes of any deployment.</li>
+    </ul>
+  </section>
+  <div class="callout"><strong data-pt="Nota de transparência" data-en="Transparency note">Nota de transparência</strong><br><span data-pt="Projeto educacional com dados 100% sintéticos. Não contém informações de clientes ou instituições, não foi calibrado para produção e não deve ser utilizado para decisões reais sobre transações ou clientes." data-en="Educational project using 100% synthetic data. It contains no customer or institutional information, has not been calibrated for production, and must not be used for real decisions about transactions or customers.">Projeto educacional com dados 100% sintéticos. Não contém informações de clientes ou instituições, não foi calibrado para produção e não deve ser utilizado para decisões reais sobre transações ou clientes.</span></div>
+</main>
+<footer><div class="wrap">Elvys Pascoal · Fraud & Risk Intelligence · <a href="../index.html#projects">Voltar aos projetos ↑</a></div></footer>
+<script>
+const langBtn=document.getElementById('lang');
+let lang='pt';
+langBtn.addEventListener('click',()=>{
+  lang=lang==='pt'?'en':'pt';
+  document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-pt][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
+  langBtn.textContent=lang==='pt'?'EN':'PT';
+});
+</script>
+</body>
+</html>
